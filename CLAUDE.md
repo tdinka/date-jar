@@ -1,9 +1,9 @@
 # Date Jar — notes for Claude Code
 
-A small private web app for Tsega and their wife: a shared jar of date ideas, "Surprise us" picks, the next planned date, and a history of dates. Two users only.
+A small private web app for Tsega and his wife: a shared jar of date ideas, "Surprise us" picks, the next planned date, and a history of dates. Two users only.
 
 ## About the owner
-- Tsega is early in their technical journey. Explain every terminal command in plain words before running it, one step at a time, and say clearly when Tsega needs to do something themselves (GitHub Desktop, Railway, Resend).
+- Tsega (he/him) is an experienced builder. Explain in plain words only commands that are new to him or risky (deleting data, production, DNS, money); skip routine ones, and say clearly when Tsega needs to do something himself (GitHub Desktop, Railway, Resend).
 - Git: Tsega commits and pushes through GitHub Desktop. Don't run `git commit`/`git push` unless asked; when a change is ready, summarize what to look for in the diff.
 
 ## Stack (matches Recipe Box, ~/Projects/recipe-app)
